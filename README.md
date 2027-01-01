@@ -45,3 +45,9 @@ All public repositories are on the [Repositories tab](https://github.com/BerkeTo
 **Vision and sensing:** Ultralytics YOLO, YOLO-NAS, OpenCV, MediaPipe, IMU and audio features (MFCC)
 **ML:** PyTorch, TensorFlow / Keras, scikit-learn, XGBoost, LightGBM, SHAP, LIME
 **Apps:** Streamlit, Gradio, FastAPI, Next.js
+
+---
+
+### Contact
+
+Email: [berkebaran00@icloud.com](mailto:berkebaran00@icloud.com)
