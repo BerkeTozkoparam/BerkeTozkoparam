@@ -39,6 +39,14 @@ All public repositories are on the [Repositories tab](https://github.com/BerkeTo
 
 ---
 
+### Publications
+
+- **Protocol-Consistent Analysis of Segmentation Quality, ROI Preprocessing, and YOLO Performance in GMAW Defect Detection**
+  Gönenç Duran, Berke Baran Tozkoparan. *Uludağ Üniversitesi Mühendislik Fakültesi Dergisi*, 31(3), 1013–1032, 2026.
+  DOI: [10.17482/uumfd.2008874](https://doi.org/10.17482/uumfd.2008874) · [Article page](https://dergipark.org.tr/tr/pub/uumfd/article/2008874)
+
+---
+
 ### Tools I reach for
 
 **Languages:** Python, JavaScript, TypeScript, SQL, Java
