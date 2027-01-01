@@ -1,41 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d0f1a"/>
-      <stop offset="1" stop-color="#1a1430"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0c"/>
+      <stop offset="1" stop-color="#161618"/>
     </linearGradient>
-    <linearGradient id="wave1" x1="0" x2="1">
-      <stop offset="0" stop-color="#6d4aff" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#b07cff" stop-opacity="0.55"/>
-    </linearGradient>
-    <linearGradient id="wave2" x1="0" x2="1">
-      <stop offset="0" stop-color="#9b7bff" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#5fd3ff" stop-opacity="0.35"/>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d4d4d4" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#d4d4d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" x2="1">
+      <stop offset="0" stop-color="#e5e5e5" stop-opacity="0"/>
+      <stop offset="1" stop-color="#e5e5e5" stop-opacity="0.35"/>
     </linearGradient>
     <linearGradient id="title" x1="0" x2="1">
-      <stop offset="0" stop-color="#e9e2ff"/>
-      <stop offset="1" stop-color="#b9a6ff"/>
+      <stop offset="0" stop-color="#f2f2f2"/>
+      <stop offset="1" stop-color="#a3a3a3"/>
     </linearGradient>
   </defs>
   <style>
-    .bit { font: 14px ui-monospace, Menlo, Consolas, monospace; fill: #8f7cff; opacity: 0.35; animation: drift linear infinite; }
-    @keyframes drift { 0% { opacity: 0; transform: translateY(12px); } 30% { opacity: 0.5; } 70% { opacity: 0.5; } 100% { opacity: 0; transform: translateY(-12px); } }
-    .trace { fill: none; stroke: #6d4aff; stroke-width: 2; stroke-dasharray: 100; stroke-dashoffset: 100; opacity: 0.8; animation: draw 6s ease-in-out infinite; }
-    @keyframes draw { 0% { stroke-dashoffset: 100; } 50% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -100; } }
-    .node { fill: #5fd3ff; animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes pulse { 0%,100% { opacity: 0.3; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.3); } }
-    .wave1 { animation: wave 9s ease-in-out infinite alternate; }
-    .wave2 { animation: wave 13s ease-in-out infinite alternate-reverse; }
-    @keyframes wave { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
-    .name { font: 700 56px Georgia, 'Times New Roman', serif; fill: url(#title); }
-    .tag { font: 400 22px system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #cfc6ff; opacity: 0.9; }
+    .grid { stroke: #2a2a2d; stroke-width: 1; }
+    .tick { font: 10px ui-monospace, Menlo, Consolas, monospace; fill: #5c5c61; }
+    .label { font: 12px ui-monospace, Menlo, Consolas, monospace; fill: #8a8a90; letter-spacing: 0.5px; }
+    .box { fill: none; stroke: #6b6b70; stroke-width: 1; stroke-dasharray: 4 4; animation: dash 8s linear infinite; }
+    @keyframes dash { to { stroke-dashoffset: -64; } }
+    .mark path { stroke: #bdbdc2; stroke-width: 1; fill: none; }
+    .mark { animation: blink 2.6s ease-in-out infinite; }
+    @keyframes blink { 0%,100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .bit { font: 11px ui-monospace, Menlo, Consolas, monospace; fill: #6b6b70; animation: fade 6s ease-in-out infinite; }
+    @keyframes fade { 0%,100% { opacity: 0.1; } 50% { opacity: 0.7; } }
+    .scan { stroke: #e5e5e5; stroke-width: 1; opacity: 0.35; animation: scan 5s linear infinite; }
+    @keyframes scan { 0% { transform: translateY(0px); } 100% { transform: translateY(300px); } }
+    .radar { transform-origin: 1250px 150px; animation: spin 7s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .ring { fill: none; stroke: #4a4a50; stroke-width: 1; }
+    .name { font: 600 52px "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: 1px; fill: url(#title); }
+    .tag { font: 400 15px ui-monospace, Menlo, Consolas, monospace; fill: #9a9aa0; letter-spacing: 2px; }
+    .rule { stroke: #3a3a3f; stroke-width: 1; }
   </style>
   <rect width="1400" height="300" fill="url(#bg)"/>
-  <text x="683" y="58" class="bit" style="animation-duration:4.43s;animation-delay:2.51s">10001000</text><text x="512" y="43" class="bit" style="animation-duration:4.23s;animation-delay:5.15s">10000100</text><text x="613" y="127" class="bit" style="animation-duration:6.74s;animation-delay:0.38s">00100010</text><text x="142" y="178" class="bit" style="animation-duration:5.24s;animation-delay:1.08s">01111111</text><text x="519" y="40" class="bit" style="animation-duration:4.82s;animation-delay:2.05s">11111001</text><text x="1021" y="127" class="bit" style="animation-duration:8.2s;animation-delay:5.67s">00111110</text><text x="990" y="198" class="bit" style="animation-duration:8.7s;animation-delay:2.13s">00111110</text><text x="1271" y="49" class="bit" style="animation-duration:8.58s;animation-delay:2.98s">10010011</text><text x="360" y="134" class="bit" style="animation-duration:8.79s;animation-delay:0.91s">11011111</text><text x="380" y="58" class="bit" style="animation-duration:4.73s;animation-delay:3.21s">00010110</text><text x="1268" y="164" class="bit" style="animation-duration:4.52s;animation-delay:3.81s">10011111</text><text x="147" y="68" class="bit" style="animation-duration:4.0s;animation-delay:0.91s">00100100</text><text x="227" y="113" class="bit" style="animation-duration:6.37s;animation-delay:0.69s">00010111</text><text x="1019" y="139" class="bit" style="animation-duration:6.39s;animation-delay:4.15s">11100011</text><text x="1077" y="25" class="bit" style="animation-duration:8.54s;animation-delay:2.13s">01001011</text><text x="476" y="156" class="bit" style="animation-duration:5.78s;animation-delay:0.17s">10001001</text><text x="77" y="91" class="bit" style="animation-duration:5.1s;animation-delay:1.36s">11011110</text><text x="422" y="106" class="bit" style="animation-duration:7.91s;animation-delay:4.5s">01011001</text><text x="999" y="65" class="bit" style="animation-duration:4.85s;animation-delay:0.76s">11011100</text><text x="329" y="171" class="bit" style="animation-duration:8.0s;animation-delay:4.36s">10110000</text><text x="230" y="154" class="bit" style="animation-duration:6.51s;animation-delay:4.58s">01000101</text><text x="687" y="86" class="bit" style="animation-duration:6.62s;animation-delay:0.11s">10011100</text><text x="921" y="218" class="bit" style="animation-duration:5.63s;animation-delay:3.11s">00000100</text><text x="1157" y="143" class="bit" style="animation-duration:6.81s;animation-delay:4.56s">00001001</text><text x="149" y="133" class="bit" style="animation-duration:8.2s;animation-delay:0.82s">10111010</text><text x="269" y="120" class="bit" style="animation-duration:7.92s;animation-delay:5.38s">11001001</text>
-  <path d="M40 70 H200 L240 40 H330" class="trace" pathLength="100"/><path d="M1060 50 H1180 L1220 90 H1360" class="trace" pathLength="100"/><path d="M980 250 H1100 L1130 220 H1240" class="trace" pathLength="100"/><path d="M120 230 H260 L300 200 H420" class="trace" pathLength="100"/>
-  <circle cx="40" cy="70" r="4" class="node"/><circle cx="330" cy="40" r="4" class="node"/><circle cx="1060" cy="50" r="4" class="node"/><circle cx="1360" cy="90" r="4" class="node"/><circle cx="980" cy="250" r="4" class="node"/><circle cx="1240" cy="220" r="4" class="node"/><circle cx="120" cy="230" r="4" class="node"/><circle cx="420" cy="200" r="4" class="node"/>
-  <path class="wave2 wave" d="M-120 230 C 250 190, 500 270, 750 235 S 1150 195, 1520 225 L1520 300 L-120 300 Z" fill="url(#wave2)"/>
-  <path class="wave1" d="M-120 255 C 230 225, 520 285, 780 258 S 1160 228, 1520 252 L1520 300 L-120 300 Z" fill="url(#wave1)"/>
+  <line x1="0" y1="0" x2="0" y2="300" class="grid"/><line x1="50" y1="0" x2="50" y2="300" class="grid"/><line x1="100" y1="0" x2="100" y2="300" class="grid"/><line x1="150" y1="0" x2="150" y2="300" class="grid"/><line x1="200" y1="0" x2="200" y2="300" class="grid"/><line x1="250" y1="0" x2="250" y2="300" class="grid"/><line x1="300" y1="0" x2="300" y2="300" class="grid"/><line x1="350" y1="0" x2="350" y2="300" class="grid"/><line x1="400" y1="0" x2="400" y2="300" class="grid"/><line x1="450" y1="0" x2="450" y2="300" class="grid"/><line x1="500" y1="0" x2="500" y2="300" class="grid"/><line x1="550" y1="0" x2="550" y2="300" class="grid"/><line x1="600" y1="0" x2="600" y2="300" class="grid"/><line x1="650" y1="0" x2="650" y2="300" class="grid"/><line x1="700" y1="0" x2="700" y2="300" class="grid"/><line x1="750" y1="0" x2="750" y2="300" class="grid"/><line x1="800" y1="0" x2="800" y2="300" class="grid"/><line x1="850" y1="0" x2="850" y2="300" class="grid"/><line x1="900" y1="0" x2="900" y2="300" class="grid"/><line x1="950" y1="0" x2="950" y2="300" class="grid"/><line x1="1000" y1="0" x2="1000" y2="300" class="grid"/><line x1="1050" y1="0" x2="1050" y2="300" class="grid"/><line x1="1100" y1="0" x2="1100" y2="300" class="grid"/><line x1="1150" y1="0" x2="1150" y2="300" class="grid"/><line x1="1200" y1="0" x2="1200" y2="300" class="grid"/><line x1="1250" y1="0" x2="1250" y2="300" class="grid"/><line x1="1300" y1="0" x2="1300" y2="300" class="grid"/><line x1="1350" y1="0" x2="1350" y2="300" class="grid"/><line x1="1400" y1="0" x2="1400" y2="300" class="grid"/><line x1="0" y1="0" x2="1400" y2="0" class="grid"/><line x1="0" y1="50" x2="1400" y2="50" class="grid"/><line x1="0" y1="100" x2="1400" y2="100" class="grid"/><line x1="0" y1="150" x2="1400" y2="150" class="grid"/><line x1="0" y1="200" x2="1400" y2="200" class="grid"/><line x1="0" y1="250" x2="1400" y2="250" class="grid"/><line x1="0" y1="300" x2="1400" y2="300" class="grid"/>
+  <ellipse cx="700" cy="150" rx="620" ry="220" fill="url(#glow)"/>
+  <text x="103" y="292" class="tick">0100</text><text x="303" y="292" class="tick">0300</text><text x="503" y="292" class="tick">0500</text><text x="703" y="292" class="tick">0700</text><text x="903" y="292" class="tick">0900</text><text x="1103" y="292" class="tick">1100</text><text x="1303" y="292" class="tick">1300</text>
+  <rect x="150" y="60" width="120" height="70" class="box"/><rect x="1080" y="70" width="140" height="60" class="box"/><rect x="300" y="200" width="90" height="55" class="box"/>
+  <g class="mark" transform="translate(700,80)"><path d="M-8 0H8M0 -8V8"/></g><g class="mark" transform="translate(520,250)"><path d="M-8 0H8M0 -8V8"/></g><g class="mark" transform="translate(1250,200)"><path d="M-8 0H8M0 -8V8"/></g>
+  <text x="420" y="60" class="bit" style="animation-delay:0s">1011 0010</text><text x="600" y="250" class="bit" style="animation-delay:1.5s">0x4F 0A</text><text x="820" y="60" class="bit" style="animation-delay:3s">FFT 512</text><text x="1200" y="150" class="bit" style="animation-delay:2s">0110 1001</text><text x="40" y="180" class="bit" style="animation-delay:4s">MFCC 13</text><text x="560" y="30" class="bit" style="animation-delay:5s">CONF 0.25</text>
+  <text x="60" y="40" class="label">TRK-01 · 0.92</text><text x="1120" y="42" class="label">TRK-02 · 0.87</text><text x="980" y="258" class="label">SEC-03 · ARMED</text><text x="140" y="252" class="label">SYS · NOMINAL</text>
+  <g>
+    <circle cx="1250" cy="150" r="30" class="ring"/>
+    <circle cx="1250" cy="150" r="60" class="ring"/>
+    <circle cx="1250" cy="150" r="90" class="ring"/>
+    <path class="radar" d="M1250 150 L1250 60 A90 90 0 0 1 1328 105 Z" fill="url(#sweep)"/>
+  </g>
+  <line class="scan" x1="0" y1="0" x2="1400" y2="0"/>
+  <line class="rule" x1="60" y1="278" x2="1340" y2="278"/>
   <text x="700" y="150" text-anchor="middle" class="name">Berke Baran Tozkoparan</text>
-  <text x="700" y="195" text-anchor="middle" class="tag">Computer Vision · Defense &amp; Security AI · NLP</text>
+  <text x="700" y="190" text-anchor="middle" class="tag">COMPUTER VISION · DEFENSE &amp; SECURITY AI · NLP</text>
 </svg>
