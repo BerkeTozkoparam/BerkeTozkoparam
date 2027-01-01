@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="300" viewBox="0 0 1400 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0f1a"/>
+      <stop offset="1" stop-color="#1a1430"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" x2="1">
+      <stop offset="0" stop-color="#6d4aff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#b07cff" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" x2="1">
+      <stop offset="0" stop-color="#9b7bff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#5fd3ff" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" x2="1">
+      <stop offset="0" stop-color="#e9e2ff"/>
+      <stop offset="1" stop-color="#b9a6ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .bit { font: 14px ui-monospace, Menlo, Consolas, monospace; fill: #8f7cff; opacity: 0.35; animation: drift linear infinite; }
+    @keyframes drift { 0% { opacity: 0; transform: translateY(12px); } 30% { opacity: 0.5; } 70% { opacity: 0.5; } 100% { opacity: 0; transform: translateY(-12px); } }
+    .trace { fill: none; stroke: #6d4aff; stroke-width: 2; stroke-dasharray: 100; stroke-dashoffset: 100; opacity: 0.8; animation: draw 6s ease-in-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 100; } 50% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -100; } }
+    .node { fill: #5fd3ff; animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%,100% { opacity: 0.3; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.3); } }
+    .wave1 { animation: wave 9s ease-in-out infinite alternate; }
+    .wave2 { animation: wave 13s ease-in-out infinite alternate-reverse; }
+    @keyframes wave { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+    .name { font: 700 56px Georgia, 'Times New Roman', serif; fill: url(#title); }
+    .tag { font: 400 22px system-ui, -apple-system, Helvetica, Arial, sans-serif; fill: #cfc6ff; opacity: 0.9; }
+  </style>
+  <rect width="1400" height="300" fill="url(#bg)"/>
+  <text x="683" y="58" class="bit" style="animation-duration:4.43s;animation-delay:2.51s">10001000</text><text x="512" y="43" class="bit" style="animation-duration:4.23s;animation-delay:5.15s">10000100</text><text x="613" y="127" class="bit" style="animation-duration:6.74s;animation-delay:0.38s">00100010</text><text x="142" y="178" class="bit" style="animation-duration:5.24s;animation-delay:1.08s">01111111</text><text x="519" y="40" class="bit" style="animation-duration:4.82s;animation-delay:2.05s">11111001</text><text x="1021" y="127" class="bit" style="animation-duration:8.2s;animation-delay:5.67s">00111110</text><text x="990" y="198" class="bit" style="animation-duration:8.7s;animation-delay:2.13s">00111110</text><text x="1271" y="49" class="bit" style="animation-duration:8.58s;animation-delay:2.98s">10010011</text><text x="360" y="134" class="bit" style="animation-duration:8.79s;animation-delay:0.91s">11011111</text><text x="380" y="58" class="bit" style="animation-duration:4.73s;animation-delay:3.21s">00010110</text><text x="1268" y="164" class="bit" style="animation-duration:4.52s;animation-delay:3.81s">10011111</text><text x="147" y="68" class="bit" style="animation-duration:4.0s;animation-delay:0.91s">00100100</text><text x="227" y="113" class="bit" style="animation-duration:6.37s;animation-delay:0.69s">00010111</text><text x="1019" y="139" class="bit" style="animation-duration:6.39s;animation-delay:4.15s">11100011</text><text x="1077" y="25" class="bit" style="animation-duration:8.54s;animation-delay:2.13s">01001011</text><text x="476" y="156" class="bit" style="animation-duration:5.78s;animation-delay:0.17s">10001001</text><text x="77" y="91" class="bit" style="animation-duration:5.1s;animation-delay:1.36s">11011110</text><text x="422" y="106" class="bit" style="animation-duration:7.91s;animation-delay:4.5s">01011001</text><text x="999" y="65" class="bit" style="animation-duration:4.85s;animation-delay:0.76s">11011100</text><text x="329" y="171" class="bit" style="animation-duration:8.0s;animation-delay:4.36s">10110000</text><text x="230" y="154" class="bit" style="animation-duration:6.51s;animation-delay:4.58s">01000101</text><text x="687" y="86" class="bit" style="animation-duration:6.62s;animation-delay:0.11s">10011100</text><text x="921" y="218" class="bit" style="animation-duration:5.63s;animation-delay:3.11s">00000100</text><text x="1157" y="143" class="bit" style="animation-duration:6.81s;animation-delay:4.56s">00001001</text><text x="149" y="133" class="bit" style="animation-duration:8.2s;animation-delay:0.82s">10111010</text><text x="269" y="120" class="bit" style="animation-duration:7.92s;animation-delay:5.38s">11001001</text>
+  <path d="M40 70 H200 L240 40 H330" class="trace" pathLength="100"/><path d="M1060 50 H1180 L1220 90 H1360" class="trace" pathLength="100"/><path d="M980 250 H1100 L1130 220 H1240" class="trace" pathLength="100"/><path d="M120 230 H260 L300 200 H420" class="trace" pathLength="100"/>
+  <circle cx="40" cy="70" r="4" class="node"/><circle cx="330" cy="40" r="4" class="node"/><circle cx="1060" cy="50" r="4" class="node"/><circle cx="1360" cy="90" r="4" class="node"/><circle cx="980" cy="250" r="4" class="node"/><circle cx="1240" cy="220" r="4" class="node"/><circle cx="120" cy="230" r="4" class="node"/><circle cx="420" cy="200" r="4" class="node"/>
+  <path class="wave2 wave" d="M-120 230 C 250 190, 500 270, 750 235 S 1150 195, 1520 225 L1520 300 L-120 300 Z" fill="url(#wave2)"/>
+  <path class="wave1" d="M-120 255 C 230 225, 520 285, 780 258 S 1160 228, 1520 252 L1520 300 L-120 300 Z" fill="url(#wave1)"/>
+  <text x="700" y="150" text-anchor="middle" class="name">Berke Baran Tozkoparan</text>
+  <text x="700" y="195" text-anchor="middle" class="tag">Computer Vision · Applied ML · NLP</text>
+</svg>

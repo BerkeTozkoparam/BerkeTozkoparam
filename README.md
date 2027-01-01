@@ -1,4 +1,6 @@
-# Berke Baran Tozkoparan
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Berke Baran Tozkoparan — Computer Vision · Applied ML · NLP"/>
+</p>
 
 I build machine-learning systems that **see, read and predict**: from detecting signatures on scanned leases to catching welding defects on a production line.
 
