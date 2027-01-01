@@ -1,42 +1,47 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Berke Baran Tozkoparan — Computer Vision · Applied ML · NLP"/>
+  <img src="assets/banner.svg" width="100%" alt="Berke Baran Tozkoparan — Computer Vision · Defense & Security AI · NLP"/>
 </p>
 
-I build machine-learning systems that **see, read and predict**: from detecting signatures on scanned leases to catching welding defects on a production line.
+I build machine-learning systems for **surveillance, threat detection and platform health**: the kind of perception and decision-support software that defense and security programs depend on. My work is prototype and academic, and I am focused on turning sensor and vision research into systems that operators can trust.
 
-**Bursa, Türkiye** · Industrial Engineering student · Computer Vision · Applied ML · NLP
+**Bursa, Türkiye** · Industrial Engineering student · Computer Vision · Sensor Fusion · Applied ML
 
 ---
 
-### Where I spend my time
+### Focus areas
 
-- **Computer vision:** YOLOv8 detection and tracking, document image processing with OpenCV, real-time video pipelines
-- **Applied ML:** tabular models (Random Forest, XGBoost, LightGBM) with explanations using SHAP and LIME
-- **Language:** intent and spam classification, sentiment analysis, Turkish text processing
-- **Shipping it:** Streamlit and Gradio dashboards, plus a few full-stack apps in Next.js
+- **Aerial and maritime surveillance:** drone detection and tracking in video, ship detection and multi-object tracking from aerial imagery
+- **Perimeter and intrusion detection:** forbidden-zone monitoring that fuses camera detections with IMU sensor data
+- **Acoustic sensing:** drone detection from microphone audio (MFCC features, XGBoost, live alerting)
+- **Threat pre-alerting:** rule-based threat scoring from gesture and motion, and Turkish text analysis for attack-intent detection
+- **Explainable decision support:** predictive maintenance with SHAP and LIME, so operators can see why a model raised an alert
+- **Positioning without GNSS:** WiFi-fingerprint indoor localization
+- **Industrial quality and readiness:** welding defect detection and equipment fault classification
 
 ---
 
 ### Featured projects
 
-| Project | What it does |
-|---|---|
-| [Signature Detection (YOLOv8)](https://github.com/BerkeTozkoparam/signature-detection-yolov8) | Finds signatures, initials, redactions and dates on scanned documents. Includes a document-grouped split and a CLI. |
-| [Welding Defect Detection](https://github.com/BerkeTozkoparam/welding-defect-detection) | An FCN + YOLOv8s ensemble for manufacturing quality control |
-| [Drone Detection](https://github.com/BerkeTozkoparam/drone-detection) | YOLOv8 detection and tracking in video |
-| [Acoustic Drone Detection](https://github.com/BerkeTozkoparam/acoustic-drone-detection) | Real-time MFCC + XGBoost classifier with a Streamlit dashboard |
-| [Earthquake Rubble Detection](https://github.com/BerkeTozkoparam/earthquake-rubble-detection) | A decision-support system built on post-disaster imagery |
-| [Sensor Fault Detector](https://github.com/BerkeTozkoparam/sensor-fault-detector) | Predictive maintenance model that reads sensor CSVs and classifies fault types |
-| [Turkish Attack-Intent Detection](https://github.com/BerkeTozkoparam/saldiri-niyeti-tespiti) | TF-IDF n-grams and a Markov chain with a Streamlit UI |
-| [WiFi Indoor Localization](https://github.com/BerkeTozkoparam/wifi-indoor-localization) | Building and floor detection from WiFi fingerprints using LightGBM |
+| Project | Area | What it does |
+|---|---|---|
+| [Drone Detection & Tracking](https://github.com/BerkeTozkoparam/drone-detection) | Aerial surveillance | YOLOv8 detection with an OpenCV tracker for video |
+| [Acoustic Drone Detection](https://github.com/BerkeTozkoparam/acoustic-drone-detection) | Acoustic sensing | Real-time MFCC + XGBoost classifier with a live dashboard |
+| [YOLO-NAS Ship Detection](https://github.com/BerkeTozkoparam/yolo-nas-ship-detection) | Maritime surveillance | Ship detection, SORT tracking, motion classification and trajectory prediction |
+| [Forbidden Zone Detection](https://github.com/BerkeTozkoparam/forbidden-zone-detection) | Perimeter security | YOLOv8 intrusion detection with IMU sensor fusion |
+| [Hand-Based Threat Detection](https://github.com/BerkeTozkoparam/Hand-Based-Threat-Detection-System) | Threat pre-alert | Gesture and motion scoring that triggers automatic recording (rule-based) |
+| [Turkish Attack-Intent Detection](https://github.com/BerkeTozkoparam/saldiri-niyeti-tespiti) | Text analysis | TF-IDF n-grams and a Markov chain with a Streamlit UI |
+| [Signature Detection (YOLOv8)](https://github.com/BerkeTozkoparam/signature-detection-yolov8) | Document processing | Detects signatures, initials, redactions and dates on scanned documents |
+| [Sensor Fault Detector](https://github.com/BerkeTozkoparam/sensor-fault-detector) | Platform health | Classifies sensor fault types from CSV readings |
+| [WiFi Indoor Localization](https://github.com/BerkeTozkoparam/wifi-indoor-localization) | Positioning | Building and floor detection from WiFi fingerprints with LightGBM |
+| [Welding Defect Detection](https://github.com/BerkeTozkoparam/welding-defect-detection) | Industrial QC | FCN + YOLOv8s ensemble for weld inspection |
 
-Browse all of my public repositories on the [Repositories tab](https://github.com/BerkeTozkoparam?tab=repositories).
+All public repositories are on the [Repositories tab](https://github.com/BerkeTozkoparam?tab=repositories).
 
 ---
 
 ### Tools I reach for
 
 **Languages:** Python, JavaScript, TypeScript, SQL, Java
-**ML / CV:** PyTorch, TensorFlow / Keras, Ultralytics YOLO, OpenCV, scikit-learn
+**Vision and sensing:** Ultralytics YOLO, YOLO-NAS, OpenCV, MediaPipe, IMU and audio features (MFCC)
+**ML:** PyTorch, TensorFlow / Keras, scikit-learn, XGBoost, LightGBM, SHAP, LIME
 **Apps:** Streamlit, Gradio, FastAPI, Next.js
-**Data:** pandas, NumPy, Plotly, Folium
